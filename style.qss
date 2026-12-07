@@ -1,0 +1,73 @@
+QLabel#timerLabel {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+QLabel#timerLabel[low="true"] {
+    color: #c00000;
+}
+
+QProgressBar {
+    border: 1px solid #808080;
+    border-radius: 5px;
+    background-color: #dcdcdc;
+    max-height: 10px;
+}
+QProgressBar::chunk {
+    background-color: #2272c8;
+    border-radius: 4px;
+}
+QProgressBar[low="true"]::chunk {
+    background-color: #c00000;
+}
+
+QLabel#turnLabel {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QLabel#roundLabel {
+    font-size: 12px;
+    color: #202020;
+}
+
+QLabel#scoreLabel {
+    font-size: 13px;
+    color: #202020;
+}
+QLabel#scoreLabel[drawer="true"] {
+    font-weight: bold;
+    color: black;
+}
+
+QFrame#divider {
+    color: #8a8a8a;
+}
+
+QPushButton {
+    background-color: #e6e6e6;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+QPushButton:hover {
+    background-color: #cfe3f7;
+    border-color: #2272c8;
+}
+QPushButton:pressed {
+    background-color: #b5d3f0;
+}
+
+QPushButton#mainButton {
+    font-weight: bold;
+}
+
+QToolButton:checked {
+    background-color: #cfe3f7;
+    border: 2px solid #2272c8;
+    border-radius: 4px;
+}
+
+QMenu::item:disabled {
+    color: #909090;
+}
